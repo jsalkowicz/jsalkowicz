@@ -2,7 +2,7 @@
 
 CISSP-certified security professional with a background in identity, data security, governance, and enterprise security engineering.
 
-I’m currently expanding my hands-on cloud security experience through Google Cloud labs and building out a portfolio that documents the work, the decisions I made, and what I learned along the way.
+I’m currently expanding my hands-on cloud security experience through Google Cloud labs and building a portfolio that documents the work, the decisions I made, and what I learned along the way.
 
 ## What I'm Working On
 
@@ -13,7 +13,7 @@ I’m currently expanding my hands-on cloud security experience through Google C
 - Cloud monitoring and observability
 - SQL for security and data analysis
 
-## Featured Cloud Security Work
+## Selected Cloud Security Work
 
 ### VPC Flow Logs + BigQuery Analysis
 Configured VPC Flow Logs, exported network traffic through Log Router, and used BigQuery SQL to analyze flow-log data.
@@ -26,24 +26,9 @@ Built a hub-and-spoke network using Google Cloud Network Connectivity Center and
 [View project](https://github.com/jsalkowicz/google-cloud-network-connectivity-center-hub-spoke-lab)
 
 ### Private Google Access + Cloud NAT
-Configured a VM without an external IP, tested Private Google Access, implemented Cloud NAT for outbound internet connectivity, and reviewed NAT logs.
+Configured a VM without an external IP, tested Private Google Access, implemented Cloud NAT for outbound connectivity, and reviewed NAT logs.
 
 [View project](https://github.com/jsalkowicz/google-cloud-private-access-cloud-nat-lab)
-
-### VPC Network Segmentation
-Worked with custom VPC networks, subnets, firewall rules, VM connectivity, network isolation, and multi-NIC architecture.
-
-[View project](https://github.com/jsalkowicz/google-cloud-vpc-network-segmentation-lab)
-
-### Cloud Observability + Monitoring
-Worked with dashboards, metrics, alerting, resource groups, and uptime monitoring in Google Cloud.
-
-[View project](https://github.com/jsalkowicz/google-cloud-observability-resource-monitoring-lab)
-
-### VPC Network Peering
-Configured VPC peering, reviewed exchanged routes, tested private VM connectivity, and explored DNS behavior across peered networks.
-
-[View project](https://github.com/jsalkowicz/google-cloud-vpc-network-peering-lab)
 
 ## Currently Learning
 
