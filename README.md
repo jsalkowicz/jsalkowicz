@@ -1,41 +1,115 @@
 # John Salkowicz
 
-CISSP-certified security professional with a background in identity, data security, governance, and enterprise security engineering.
+I work in data protection and security, with experience across data governance, identity, permissions, access control, and customer-facing security work.
 
-I’m currently expanding my hands-on cloud security experience through Google Cloud labs and building a portfolio that documents the work, the decisions I made, and what I learned along the way.
+A lot of my background has been around the same core problem: finding sensitive data, understanding who can reach it, and reducing unnecessary access without disrupting the business.
 
-## What I'm Working On
+This GitHub is where I document the hands-on work I am doing to deepen that experience across Microsoft and cloud security platforms.
 
-- Google Cloud networking and security
-- VPC architecture and connectivity
-- Network logging and traffic analysis
-- IAM and access controls
-- Cloud monitoring and observability
-- SQL for security and data analysis
+## Current focus
 
-## Selected Cloud Security Work
+Right now I am spending most of my time on:
 
-### VPC Flow Logs + BigQuery Analysis
-Configured VPC Flow Logs, exported network traffic through Log Router, and used BigQuery SQL to analyze flow-log data.
+- **Microsoft Purview** — information protection, sensitivity labels, DLP, Data Security Posture Management, classification, and investigation workflows
+- **Microsoft Azure** — Entra ID, RBAC, Storage security, Shared Key, SAS, encryption, logging, and access validation
+- **Google Cloud** — IAM, KMS, BigQuery, audit logging, data access controls, and separation of duties
 
-[View project](https://github.com/jsalkowicz/google-cloud-vpc-flow-logs-bigquery-analysis-lab)
+The common thread across all three is:
 
-### Network Connectivity Center Hub-and-Spoke
-Built a hub-and-spoke network using Google Cloud Network Connectivity Center and verified private connectivity between previously isolated VPC networks.
+**Data Protection + Identity + Cloud Security**
 
-[View project](https://github.com/jsalkowicz/google-cloud-network-connectivity-center-hub-spoke-lab)
+## Hands-on projects
 
-### Private Google Access + Cloud NAT
-Configured a VM without an external IP, tested Private Google Access, implemented Cloud NAT for outbound connectivity, and reviewed NAT logs.
+### Microsoft Azure Storage Security
 
-[View project](https://github.com/jsalkowicz/google-cloud-private-access-cloud-nat-lab)
+[Microsoft Azure Storage Security Labs](https://github.com/jsalkowicz/microsoft-azure-storage-security)
 
-## Currently Learning
+This project is a hands-on Azure lab series built with synthetic data. I am using it to validate how storage security controls behave in practice rather than just reading through the configuration options.
 
-I’m continuing to build on the cloud work above while working through SQL and expanding into Python-based security projects.
+The work includes:
 
-The goal of this portfolio is simple: document work that I can explain, defend, and build on.
+- Microsoft Entra ID
+- Azure RBAC
+- container-level least privilege
+- Storage account security
+- Shared Key and key rotation
+- Shared Access Signatures
+- encryption in transit and at rest
+- logging and evidence collection
 
-## Connect
+One of the first tests was intentionally simple:
 
-[LinkedIn](https://www.linkedin.com/in/john-salkowicz-cissp-5376805b/)
+```text
+Northstar Claims Reader
+├── claims          -> ALLOWED
+└── humanresources  -> DENIED
+```
+
+The point was to prove that the role assignment and scope actually produced the expected access result.
+
+### Microsoft Purview
+
+I am also building hands-on experience with Microsoft Purview around:
+
+- sensitivity labels
+- information protection
+- data loss prevention
+- Data Security Posture Management
+- sensitive data discovery and classification
+- investigating risky data activity
+- understanding how Purview fits with identity and access controls
+
+My goal is to understand Purview as part of a broader data-protection program, not as a standalone console.
+
+### Google Cloud
+
+I am continuing to build on my Google Cloud security work, including:
+
+- IAM
+- Cloud KMS
+- encryption and key management
+- BigQuery
+- audit logging
+- data access controls
+- separation of duties
+
+## Background
+
+My background includes:
+
+- Varonis
+- data governance and protection
+- identity engineering
+- Microsoft 365
+- Microsoft Entra ID
+- CyberArk
+- Windows and Unix identity hygiene
+- NetApp, Isilon, and Nutanix
+- ServiceNow
+- SQL
+- data classification
+- permissions and access remediation
+
+I also hold the **CISSP** certification.
+
+## How I approach the labs
+
+I try to keep the work here close to how I would approach a real security problem:
+
+```text
+Understand the data
+        ↓
+Understand the identity
+        ↓
+Understand the access path
+        ↓
+Apply the control
+        ↓
+Test the expected behavior
+        ↓
+Capture evidence
+```
+
+A control being configured is not enough. I want to be able to show that it actually worked.
+
+The repositories here use synthetic data and training environments. I document the work I actually perform, including testing, troubleshooting, and the evidence behind the result.
