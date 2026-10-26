@@ -1,30 +1,52 @@
-# John Salkowicz
+# John Salkowicz, CISSP
 
-I work in data protection and security, with experience across data governance, identity, permissions, access control, and customer-facing security work.
+I am a cybersecurity professional with 15+ years of IT and security experience across data protection, data governance, identity and access management, privileged access, classification, least privilege, and enterprise security implementations.
 
-A lot of my background has been around the same core problem: finding sensitive data, understanding who can reach it, and reducing unnecessary access without disrupting the business.
+Much of my background has focused on understanding where sensitive data lives, who can access it, and how to reduce unnecessary exposure without disrupting the business.
 
-This GitHub is where I document the hands-on work I am doing to deepen that experience across Microsoft and cloud security platforms.
+I am now building on that experience with a focus on **AI Security Engineering and Analysis**.
 
 ## Current focus
 
-Right now I am spending most of my time on:
+My current learning and portfolio work is focused on:
 
-- **Microsoft Purview** — information protection, sensitivity labels, DLP, Data Security Posture Management, classification, and investigation workflows
-- **Microsoft Azure** — Entra ID, RBAC, Storage security, Shared Key, SAS, encryption, logging, and access validation
-- **Google Cloud** — IAM, KMS, BigQuery, audit logging, data access controls, and separation of duties
+- **Python for Security Automation** — scripting, file handling, structured data, APIs, and security-focused automation
+- **AI & LLM Security** — prompt injection, secure AI application design, AI threat modeling, and model/application risk
+- **AI Agents & MCP Security** — tool permissions, excessive agency, identity, trust boundaries, and least privilege
+- **RAG Security** — retrieval security, knowledge poisoning, data exposure, and authorization
+- **AI Red Teaming** — adversarial testing, evaluation, attack simulation, and remediation
+- **Cloud AI Security** — Microsoft Azure, Google Cloud, identity, logging, monitoring, and security controls
+- **AI Detection & Incident Response** — telemetry, detection engineering, investigation, and response
 
-The common thread across all three is:
+The direction I am building toward is:
 
-**Data Protection + Identity + Cloud Security**
+**Data Protection + Identity + Cloud Security + AI Security**
 
 ## Hands-on projects
+
+### Python Learning and Security Foundations
+
+[Python Learning and Security Foundations](https://github.com/jsalkowicz/python-learning-and-security-foundations)
+
+This repository documents my progression through guided Python training as I build toward original security automation and AI security projects.
+
+The work currently includes:
+
+- Python fundamentals and conditional logic
+- loops and functions
+- data structures
+- modules, files, and exception handling
+- operating-system interaction with Python
+- guided security-related Python projects
+- documented troubleshooting and learning notes
+
+Guided exercises are clearly identified as training work rather than presented as original projects.
 
 ### Microsoft Azure Storage Security
 
 [Microsoft Azure Storage Security Labs](https://github.com/jsalkowicz/microsoft-azure-storage-security)
 
-This project is a hands-on Azure lab series built with synthetic data. I am using it to validate how storage security controls behave in practice rather than just reading through the configuration options.
+This project is a hands-on Azure lab series built with synthetic data. I used it to validate how storage security controls behave in practice rather than only reviewing configuration options.
 
 The work includes:
 
@@ -34,82 +56,97 @@ The work includes:
 - Storage account security
 - Shared Key and key rotation
 - Shared Access Signatures
-- encryption in transit and at rest
+- Azure Data Lake Storage Gen2 security
 - logging and evidence collection
+- Microsoft Sentinel detection and incident investigation
 
-One of the first tests was intentionally simple:
+One of the core ideas behind the work was simple:
 
 ```text
-Northstar Claims Reader
-├── claims          -> ALLOWED
-└── humanresources  -> DENIED
+Identity
+   ↓
+Access
+   ↓
+Control
+   ↓
+Test
+   ↓
+Evidence
 ```
-
-The point was to prove that the role assignment and scope actually produced the expected access result.
 
 ### Microsoft Purview
 
-I am also building hands-on experience with Microsoft Purview around:
+[Microsoft Purview Data Protection Labs](https://github.com/jsalkowicz/microsoft-purview-data-protection-labs)
 
+My Purview work focuses on hands-on data-protection controls using synthetic data and training environments, including:
+
+- sensitive information types
 - sensitivity labels
 - information protection
 - data loss prevention
-- Data Security Posture Management
-- sensitive data discovery and classification
-- investigating risky data activity
-- understanding how Purview fits with identity and access controls
-
-My goal is to understand Purview as part of a broader data-protection program, not as a standalone console.
+- classification
+- validation and tuning
+- evidence collection
+- documented platform and tenant limitations
 
 ### Google Cloud
 
-I am continuing to build on my Google Cloud security work, including:
+My Google Cloud security portfolio includes hands-on labs covering:
 
-- IAM
+- IAM and custom roles
+- VPC network segmentation
+- VPC Flow Logs and BigQuery analysis
 - Cloud KMS
-- encryption and key management
-- BigQuery
 - audit logging
-- data access controls
-- separation of duties
+- private access and Cloud NAT
+- network peering
+- Network Connectivity Center
+- DNS geolocation routing
+- observability and resource monitoring
 
 ## Background
 
-My background includes:
+My professional background includes:
 
-- Varonis
-- data governance and protection
-- identity engineering
-- Microsoft 365
-- Microsoft Entra ID
-- CyberArk
-- Windows and Unix identity hygiene
-- NetApp, Isilon, and Nutanix
-- ServiceNow
-- SQL
+- data protection and data governance
+- identity and access management
+- privileged access
+- least-privilege access governance
 - data classification
+- Microsoft 365
+- Microsoft Purview
+- CyberArk
+- Varonis
+- Windows and UNIX identity hygiene
+- NetApp, Dell EMC Isilon, and Nutanix
+- ServiceNow and API integration
 - permissions and access remediation
+- client-facing security implementation and technical delivery
 
-I also hold the **CISSP** certification.
+I hold the **CISSP** certification and the **Google Cloud Cybersecurity Certificate**.
 
-## How I approach the labs
+## How I approach the work
 
 I try to keep the work here close to how I would approach a real security problem:
 
 ```text
-Understand the data
+Understand the asset
         ↓
 Understand the identity
         ↓
 Understand the access path
         ↓
-Apply the control
+Identify the risk
         ↓
-Test the expected behavior
+Apply or test the control
+        ↓
+Observe the result
         ↓
 Capture evidence
+        ↓
+Document limitations
 ```
 
-A control being configured is not enough. I want to be able to show that it actually worked.
+A control being configured is not enough. I want to understand why it exists, test whether it behaves as expected, and be able to explain the result.
 
-The repositories here use synthetic data and training environments. I document the work I actually perform, including testing, troubleshooting, and the evidence behind the result.
+The repositories here use synthetic data and training environments. Guided work is labeled as guided, and original projects will be clearly identified as I move deeper into AI security engineering.
